@@ -338,6 +338,26 @@ const INLINE_GEOJSON = {
       "geometry": {
         "type": "Point",
         "coordinates": [
+          126.807484704575,
+          37.3686635414559
+        ]
+      },
+      "properties": {
+        "name": "제일약국",
+        "category": "약국",
+        "address": "경기도 시흥시 능곡군자1길 1, 청솔 프라자 103호 (군자동)",
+        "phone": "070-7604-6294",
+        "date": "2026-12-01",
+        "sido": "경기도",
+        "sigungu": "시흥시",
+        "color": "#2ecc71"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           127.321429547977,
           37.2031908481063
         ]
@@ -370,6 +390,26 @@ const INLINE_GEOJSON = {
         "date": "2026-11-30",
         "sido": "경기도",
         "sigungu": "고양시",
+        "color": "#2ecc71"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.783698088818,
+          37.4908425280954
+        ]
+      },
+      "properties": {
+        "name": "심곡온누리약국",
+        "category": "약국",
+        "address": "경기도 부천시 원미구 부흥로 384-1, 1층 일부호 (심곡동)",
+        "phone": "",
+        "date": "2026-11-30",
+        "sido": "경기도",
+        "sigungu": "부천시",
         "color": "#2ecc71"
       }
     },
@@ -552,113 +592,13 @@ const INLINE_GEOJSON = {
         "sigungu": "성동구",
         "color": "#2ecc71"
       }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          126.834893863585,
-          37.5584038640061
-        ]
-      },
-      "properties": {
-        "name": "마곡발산 밴스의원",
-        "category": "의원",
-        "address": "서울특별시 강서구 공항대로 248, 대방빌딩 2층 205,207,208,209,210호 (마곡동)",
-        "phone": "02-6956-0140",
-        "date": "2026-11-25",
-        "sido": "서울특별시",
-        "sigungu": "강서구",
-        "color": "#3498db"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          126.931583339829,
-          37.5491047792517
-        ]
-      },
-      "properties": {
-        "name": "마포본탄탄의원",
-        "category": "의원",
-        "address": "서울특별시 마포구 서강로 65, 4층, 5층 (창전동)",
-        "phone": "02-6384-7582",
-        "date": "2026-11-25",
-        "sido": "서울특별시",
-        "sigungu": "마포구",
-        "color": "#3498db"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          126.974220692936,
-          37.5623476194365
-        ]
-      },
-      "properties": {
-        "name": "시청역성모정형외과의원",
-        "category": "의원",
-        "address": "서울특별시 중구 세종대로11길 30, 3층 (서소문동)",
-        "phone": "02-776-6600",
-        "date": "2026-11-25",
-        "sido": "서울특별시",
-        "sigungu": "중구",
-        "color": "#3498db"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          127.016926228167,
-          37.2789593423392
-        ]
-      },
-      "properties": {
-        "name": "백화점약국",
-        "category": "약국",
-        "address": "경기도 수원시 팔달구 정조로 794, 선민빌딩 1층 (팔달로2가)",
-        "phone": "031-245-3337",
-        "date": "2026-11-25",
-        "sido": "경기도",
-        "sigungu": "수원시",
-        "color": "#2ecc71"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          126.838937490322,
-          37.5409899221223
-        ]
-      },
-      "properties": {
-        "name": "오늘약국",
-        "category": "약국",
-        "address": "서울특별시 강서구 화곡로 154, 청산빌딩 1층 일부호 (화곡동)",
-        "phone": "02-2601-5268",
-        "date": "2026-11-25",
-        "sido": "서울특별시",
-        "sigungu": "강서구",
-        "color": "#2ecc71"
-      }
     }
   ]
 };
 const INLINE_KML = `<?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>서울/경기 신규 허가 의료기관 (2026-12-02)</name>
+    <name>서울/경기 신규 허가 의료기관 (2026-12-03)</name>
     <description>의료기관 신규 허가 정보 (행정안전부 공공데이터)</description>
     <Style id="병원">
       <IconStyle>
@@ -679,6 +619,14 @@ const INLINE_KML = `<?xml version="1.0" encoding="UTF-8"?>
       </IconStyle>
     </Style>
     <Placemark>
+      <name>제일약국</name>
+      <description>[약국] 허가일: 2026-12-01 | 주소: 경기도 시흥시 능곡군자1길 1, 청솔 프라자 103호 (군자동) | 전화: 070-7604-6294</description>
+      <styleUrl>#약국</styleUrl>
+      <Point>
+        <coordinates>126.807484704575,37.3686635414559,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>희망약국</name>
       <description>[약국] 허가일: 2026-11-30 | 주소: 경기도 용인시 처인구 원삼면 원양로 628, 1층 101호 | 전화: </description>
       <styleUrl>#약국</styleUrl>
@@ -692,6 +640,14 @@ const INLINE_KML = `<?xml version="1.0" encoding="UTF-8"?>
       <styleUrl>#약국</styleUrl>
       <Point>
         <coordinates>126.773393488954,37.6584011318816,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>심곡온누리약국</name>
+      <description>[약국] 허가일: 2026-11-30 | 주소: 경기도 부천시 원미구 부흥로 384-1, 1층 일부호 (심곡동) | 전화: </description>
+      <styleUrl>#약국</styleUrl>
+      <Point>
+        <coordinates>126.783698088818,37.4908425280954,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -764,46 +720,6 @@ const INLINE_KML = `<?xml version="1.0" encoding="UTF-8"?>
       <styleUrl>#약국</styleUrl>
       <Point>
         <coordinates>127.057478873633,37.5438718421645,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>마곡발산 밴스의원</name>
-      <description>[의원] 허가일: 2026-11-25 | 주소: 서울특별시 강서구 공항대로 248, 대방빌딩 2층 205,207,208,209,210호 (마곡동) | 전화: 02-6956-0140</description>
-      <styleUrl>#의원</styleUrl>
-      <Point>
-        <coordinates>126.834893863585,37.5584038640061,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>마포본탄탄의원</name>
-      <description>[의원] 허가일: 2026-11-25 | 주소: 서울특별시 마포구 서강로 65, 4층, 5층 (창전동) | 전화: 02-6384-7582</description>
-      <styleUrl>#의원</styleUrl>
-      <Point>
-        <coordinates>126.931583339829,37.5491047792517,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>시청역성모정형외과의원</name>
-      <description>[의원] 허가일: 2026-11-25 | 주소: 서울특별시 중구 세종대로11길 30, 3층 (서소문동) | 전화: 02-776-6600</description>
-      <styleUrl>#의원</styleUrl>
-      <Point>
-        <coordinates>126.974220692936,37.5623476194365,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>백화점약국</name>
-      <description>[약국] 허가일: 2026-11-25 | 주소: 경기도 수원시 팔달구 정조로 794, 선민빌딩 1층 (팔달로2가) | 전화: 031-245-3337</description>
-      <styleUrl>#약국</styleUrl>
-      <Point>
-        <coordinates>127.016926228167,37.2789593423392,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>오늘약국</name>
-      <description>[약국] 허가일: 2026-11-25 | 주소: 서울특별시 강서구 화곡로 154, 청산빌딩 1층 일부호 (화곡동) | 전화: 02-2601-5268</description>
-      <styleUrl>#약국</styleUrl>
-      <Point>
-        <coordinates>126.838937490322,37.5409899221223,0</coordinates>
       </Point>
     </Placemark>
   </Document>
