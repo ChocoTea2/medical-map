@@ -338,6 +338,26 @@ const INLINE_GEOJSON = {
       "geometry": {
         "type": "Point",
         "coordinates": [
+          126.965467620952,
+          37.3608094625219
+        ]
+      },
+      "properties": {
+        "name": "햇살약국",
+        "category": "약국",
+        "address": "경기도 의왕시 어내들로 8, 근린생활시설 1층 109호 (오전동, 의왕 센트라인 데시앙)",
+        "phone": "031-360-2900",
+        "date": "2026-12-03",
+        "sido": "경기도",
+        "sigungu": "의왕시",
+        "color": "#2ecc71"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           126.815497306415,
           37.3414187124417
         ]
@@ -512,33 +532,13 @@ const INLINE_GEOJSON = {
         "sigungu": "종로구",
         "color": "#2ecc71"
       }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          126.9810075639,
-          37.5653458904198
-        ]
-      },
-      "properties": {
-        "name": "스톤의원",
-        "category": "의원",
-        "address": "서울특별시 중구 을지로 30, 롯데호텔 9층 (소공동)",
-        "phone": "",
-        "date": "2026-11-27",
-        "sido": "서울특별시",
-        "sigungu": "중구",
-        "color": "#3498db"
-      }
     }
   ]
 };
 const INLINE_KML = `<?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>서울/경기 신규 허가 의료기관 (2026-12-04)</name>
+    <name>서울/경기 신규 허가 의료기관 (2026-12-05)</name>
     <description>의료기관 신규 허가 정보 (행정안전부 공공데이터)</description>
     <Style id="병원">
       <IconStyle>
@@ -558,6 +558,14 @@ const INLINE_KML = `<?xml version="1.0" encoding="UTF-8"?>
         <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
       </IconStyle>
     </Style>
+    <Placemark>
+      <name>햇살약국</name>
+      <description>[약국] 허가일: 2026-12-03 | 주소: 경기도 의왕시 어내들로 8, 근린생활시설 1층 109호 (오전동, 의왕 센트라인 데시앙) | 전화: 031-360-2900</description>
+      <styleUrl>#약국</styleUrl>
+      <Point>
+        <coordinates>126.965467620952,37.3608094625219,0</coordinates>
+      </Point>
+    </Placemark>
     <Placemark>
       <name>메디라이프 약국</name>
       <description>[약국] 허가일: 2026-12-02 | 주소: 경기도 안산시 단원구 달미로 64, 롯데마트 2층 일부호 (선부동) | 전화: </description>
@@ -628,14 +636,6 @@ const INLINE_KML = `<?xml version="1.0" encoding="UTF-8"?>
       <styleUrl>#약국</styleUrl>
       <Point>
         <coordinates>127.022779696821,37.5749410014034,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>스톤의원</name>
-      <description>[의원] 허가일: 2026-11-27 | 주소: 서울특별시 중구 을지로 30, 롯데호텔 9층 (소공동) | 전화: </description>
-      <styleUrl>#의원</styleUrl>
-      <Point>
-        <coordinates>126.9810075639,37.5653458904198,0</coordinates>
       </Point>
     </Placemark>
   </Document>
