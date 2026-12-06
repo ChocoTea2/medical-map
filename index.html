@@ -338,6 +338,66 @@ const INLINE_GEOJSON = {
       "geometry": {
         "type": "Point",
         "coordinates": [
+          127.045196989614,
+          37.5184583136717
+        ]
+      },
+      "properties": {
+        "name": "청담셀리젠의원",
+        "category": "의원",
+        "address": "서울특별시 강남구 학동로63길 4-1, 2층~6층 (청담동)",
+        "phone": "02-515-7785",
+        "date": "2026-12-04",
+        "sido": "서울특별시",
+        "sigungu": "강남구",
+        "color": "#3498db"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.970292229817,
+          37.5206277049128
+        ]
+      },
+      "properties": {
+        "name": "이촌바른약국",
+        "category": "약국",
+        "address": "서울특별시 용산구 이촌로64길 14, 112호 (이촌동)",
+        "phone": "",
+        "date": "2026-12-04",
+        "sido": "서울특별시",
+        "sigungu": "용산구",
+        "color": "#2ecc71"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.064180575655,
+          37.5418150121901
+        ]
+      },
+      "properties": {
+        "name": "성수리더스정형외과의원",
+        "category": "의원",
+        "address": "서울특별시 광진구 아차산로 188, 청진빌딩 1층 101호 (자양동)",
+        "phone": "02-462-7382",
+        "date": "2026-12-03",
+        "sido": "서울특별시",
+        "sigungu": "광진구",
+        "color": "#3498db"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           126.965467620952,
           37.3608094625219
         ]
@@ -351,6 +411,26 @@ const INLINE_GEOJSON = {
         "sido": "경기도",
         "sigungu": "의왕시",
         "color": "#2ecc71"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.766883202156,
+          37.7519885302207
+        ]
+      },
+      "properties": {
+        "name": "연세본튼튼의원",
+        "category": "의원",
+        "address": "경기도 파주시 금빛로 24, 우평프라자 3층 302~304호 (금촌동)",
+        "phone": "031-941-3278",
+        "date": "2026-12-02",
+        "sido": "경기도",
+        "sigungu": "파주시",
+        "color": "#3498db"
       }
     },
     {
@@ -538,7 +618,7 @@ const INLINE_GEOJSON = {
 const INLINE_KML = `<?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>서울/경기 신규 허가 의료기관 (2026-12-05)</name>
+    <name>서울/경기 신규 허가 의료기관 (2026-12-06)</name>
     <description>의료기관 신규 허가 정보 (행정안전부 공공데이터)</description>
     <Style id="병원">
       <IconStyle>
@@ -559,11 +639,43 @@ const INLINE_KML = `<?xml version="1.0" encoding="UTF-8"?>
       </IconStyle>
     </Style>
     <Placemark>
+      <name>청담셀리젠의원</name>
+      <description>[의원] 허가일: 2026-12-04 | 주소: 서울특별시 강남구 학동로63길 4-1, 2층~6층 (청담동) | 전화: 02-515-7785</description>
+      <styleUrl>#의원</styleUrl>
+      <Point>
+        <coordinates>127.045196989614,37.5184583136717,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>이촌바른약국</name>
+      <description>[약국] 허가일: 2026-12-04 | 주소: 서울특별시 용산구 이촌로64길 14, 112호 (이촌동) | 전화: </description>
+      <styleUrl>#약국</styleUrl>
+      <Point>
+        <coordinates>126.970292229817,37.5206277049128,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>성수리더스정형외과의원</name>
+      <description>[의원] 허가일: 2026-12-03 | 주소: 서울특별시 광진구 아차산로 188, 청진빌딩 1층 101호 (자양동) | 전화: 02-462-7382</description>
+      <styleUrl>#의원</styleUrl>
+      <Point>
+        <coordinates>127.064180575655,37.5418150121901,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>햇살약국</name>
       <description>[약국] 허가일: 2026-12-03 | 주소: 경기도 의왕시 어내들로 8, 근린생활시설 1층 109호 (오전동, 의왕 센트라인 데시앙) | 전화: 031-360-2900</description>
       <styleUrl>#약국</styleUrl>
       <Point>
         <coordinates>126.965467620952,37.3608094625219,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>연세본튼튼의원</name>
+      <description>[의원] 허가일: 2026-12-02 | 주소: 경기도 파주시 금빛로 24, 우평프라자 3층 302~304호 (금촌동) | 전화: 031-941-3278</description>
+      <styleUrl>#의원</styleUrl>
+      <Point>
+        <coordinates>126.766883202156,37.7519885302207,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
