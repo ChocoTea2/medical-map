@@ -378,6 +378,26 @@ const INLINE_GEOJSON = {
       "geometry": {
         "type": "Point",
         "coordinates": [
+          126.918293772797,
+          37.5935174561256
+        ]
+      },
+      "properties": {
+        "name": "서서울마디척척신경외과의원",
+        "category": "의원",
+        "address": "서울특별시 은평구 응암로 244, 서서울농협 금융유통종합센터 3층 (응암동)",
+        "phone": "02-340-7575",
+        "date": "2026-12-03",
+        "sido": "서울특별시",
+        "sigungu": "은평구",
+        "color": "#3498db"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           127.064180575655,
           37.5418150121901
         ]
@@ -452,73 +472,13 @@ const INLINE_GEOJSON = {
         "sigungu": "안산시",
         "color": "#2ecc71"
       }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          126.774526348385,
-          37.7648793577996
-        ]
-      },
-      "properties": {
-        "name": "금촌일번약국",
-        "category": "약국",
-        "address": "경기도 파주시 중앙로 328, 엠에이치타워 1층 104호 (금촌동)",
-        "phone": "031-944-8856",
-        "date": "2026-12-01",
-        "sido": "경기도",
-        "sigungu": "파주시",
-        "color": "#2ecc71"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          126.807484704575,
-          37.3686635414559
-        ]
-      },
-      "properties": {
-        "name": "제일약국",
-        "category": "약국",
-        "address": "경기도 시흥시 능곡군자1길 1, 청솔 프라자 103호 (군자동)",
-        "phone": "070-7604-6294",
-        "date": "2026-12-01",
-        "sido": "경기도",
-        "sigungu": "시흥시",
-        "color": "#2ecc71"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          127.057847776427,
-          37.4802867173431
-        ]
-      },
-      "properties": {
-        "name": "강남365약국",
-        "category": "약국",
-        "address": "서울특별시 강남구 개포로 310, 상가획지 3동 212호 (개포동, 디에이치퍼스티어아이파크)",
-        "phone": "",
-        "date": "2026-12-01",
-        "sido": "서울특별시",
-        "sigungu": "강남구",
-        "color": "#2ecc71"
-      }
     }
   ]
 };
 const INLINE_KML = `<?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>서울/경기 신규 허가 의료기관 (2026-12-08)</name>
+    <name>서울/경기 신규 허가 의료기관 (2026-12-09)</name>
     <description>의료기관 신규 허가 정보 (행정안전부 공공데이터)</description>
     <Style id="병원">
       <IconStyle>
@@ -555,6 +515,14 @@ const INLINE_KML = `<?xml version="1.0" encoding="UTF-8"?>
       </Point>
     </Placemark>
     <Placemark>
+      <name>서서울마디척척신경외과의원</name>
+      <description>[의원] 허가일: 2026-12-03 | 주소: 서울특별시 은평구 응암로 244, 서서울농협 금융유통종합센터 3층 (응암동) | 전화: 02-340-7575</description>
+      <styleUrl>#의원</styleUrl>
+      <Point>
+        <coordinates>126.918293772797,37.5935174561256,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>성수리더스정형외과의원</name>
       <description>[의원] 허가일: 2026-12-03 | 주소: 서울특별시 광진구 아차산로 188, 청진빌딩 1층 101호 (자양동) | 전화: 02-462-7382</description>
       <styleUrl>#의원</styleUrl>
@@ -584,30 +552,6 @@ const INLINE_KML = `<?xml version="1.0" encoding="UTF-8"?>
       <styleUrl>#약국</styleUrl>
       <Point>
         <coordinates>126.815497306415,37.3414187124417,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>금촌일번약국</name>
-      <description>[약국] 허가일: 2026-12-01 | 주소: 경기도 파주시 중앙로 328, 엠에이치타워 1층 104호 (금촌동) | 전화: 031-944-8856</description>
-      <styleUrl>#약국</styleUrl>
-      <Point>
-        <coordinates>126.774526348385,37.7648793577996,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>제일약국</name>
-      <description>[약국] 허가일: 2026-12-01 | 주소: 경기도 시흥시 능곡군자1길 1, 청솔 프라자 103호 (군자동) | 전화: 070-7604-6294</description>
-      <styleUrl>#약국</styleUrl>
-      <Point>
-        <coordinates>126.807484704575,37.3686635414559,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>강남365약국</name>
-      <description>[약국] 허가일: 2026-12-01 | 주소: 서울특별시 강남구 개포로 310, 상가획지 3동 212호 (개포동, 디에이치퍼스티어아이파크) | 전화: </description>
-      <styleUrl>#약국</styleUrl>
-      <Point>
-        <coordinates>127.057847776427,37.4802867173431,0</coordinates>
       </Point>
     </Placemark>
   </Document>
