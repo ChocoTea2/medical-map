@@ -338,6 +338,126 @@ const INLINE_GEOJSON = {
       "geometry": {
         "type": "Point",
         "coordinates": [
+          127.201568431253,
+          37.6981139061706
+        ]
+      },
+      "properties": {
+        "name": "메디필드 서울병원",
+        "category": "병원",
+        "address": "경기도 남양주시 오남읍 진건오남로797번길 9",
+        "phone": "1566-1590",
+        "date": "2026-12-08",
+        "sido": "경기도",
+        "sigungu": "남양주시",
+        "color": "#e74c3c"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.034698883723,
+          37.5154979232616
+        ]
+      },
+      "properties": {
+        "name": "청담더담외과의원",
+        "category": "의원",
+        "address": "서울특별시 강남구 학동로 233, 디와이빌딩 4층(전체), 5층(일부) (논현동)",
+        "phone": "02-512-0222",
+        "date": "2026-12-08",
+        "sido": "서울특별시",
+        "sigungu": "강남구",
+        "color": "#3498db"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.021019329669,
+          37.5162788961317
+        ]
+      },
+      "properties": {
+        "name": "그래성형외과의원",
+        "category": "의원",
+        "address": "서울특별시 강남구 도산대로 110, 케이비엘 센터 9층 (논현동)",
+        "phone": "02-547-1141",
+        "date": "2026-12-08",
+        "sido": "서울특별시",
+        "sigungu": "강남구",
+        "color": "#3498db"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.138673354172,
+          37.4647382626549
+        ]
+      },
+      "properties": {
+        "name": "모자연약국",
+        "category": "약국",
+        "address": "경기도 성남시 수정구 위례서일로 26, 창곡동 559-6번지 207호 (창곡동)",
+        "phone": "031-759-1107",
+        "date": "2026-12-08",
+        "sido": "경기도",
+        "sigungu": "성남시",
+        "color": "#2ecc71"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.038579520544,
+          37.5757971648836
+        ]
+      },
+      "properties": {
+        "name": "자연다림노아한약국",
+        "category": "약국",
+        "address": "서울특별시 동대문구 고산자로 406, 화성빌딩 6층 608호 (용두동)",
+        "phone": "02-959-1075",
+        "date": "2026-12-08",
+        "sido": "서울특별시",
+        "sigungu": "동대문구",
+        "color": "#2ecc71"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.011201200552,
+          37.5553173496812
+        ]
+      },
+      "properties": {
+        "name": "당근약국",
+        "category": "약국",
+        "address": "서울특별시 중구 다산로 130, 104호 (신당동)",
+        "phone": "070-8801-8282",
+        "date": "2026-12-08",
+        "sido": "서울특별시",
+        "sigungu": "중구",
+        "color": "#2ecc71"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           127.045196989614,
           37.5184583136717
         ]
@@ -432,53 +552,13 @@ const INLINE_GEOJSON = {
         "sigungu": "의왕시",
         "color": "#2ecc71"
       }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          126.766883202156,
-          37.7519885302207
-        ]
-      },
-      "properties": {
-        "name": "연세본튼튼의원",
-        "category": "의원",
-        "address": "경기도 파주시 금빛로 24, 우평프라자 3층 302~304호 (금촌동)",
-        "phone": "031-941-3278",
-        "date": "2026-12-02",
-        "sido": "경기도",
-        "sigungu": "파주시",
-        "color": "#3498db"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          126.815497306415,
-          37.3414187124417
-        ]
-      },
-      "properties": {
-        "name": "메디라이프 약국",
-        "category": "약국",
-        "address": "경기도 안산시 단원구 달미로 64, 롯데마트 2층 일부호 (선부동)",
-        "phone": "",
-        "date": "2026-12-02",
-        "sido": "경기도",
-        "sigungu": "안산시",
-        "color": "#2ecc71"
-      }
     }
   ]
 };
 const INLINE_KML = `<?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>서울/경기 신규 허가 의료기관 (2026-12-09)</name>
+    <name>서울/경기 신규 허가 의료기관 (2026-12-10)</name>
     <description>의료기관 신규 허가 정보 (행정안전부 공공데이터)</description>
     <Style id="병원">
       <IconStyle>
@@ -498,6 +578,54 @@ const INLINE_KML = `<?xml version="1.0" encoding="UTF-8"?>
         <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
       </IconStyle>
     </Style>
+    <Placemark>
+      <name>메디필드 서울병원</name>
+      <description>[병원] 허가일: 2026-12-08 | 주소: 경기도 남양주시 오남읍 진건오남로797번길 9 | 전화: 1566-1590</description>
+      <styleUrl>#병원</styleUrl>
+      <Point>
+        <coordinates>127.201568431253,37.6981139061706,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>청담더담외과의원</name>
+      <description>[의원] 허가일: 2026-12-08 | 주소: 서울특별시 강남구 학동로 233, 디와이빌딩 4층(전체), 5층(일부) (논현동) | 전화: 02-512-0222</description>
+      <styleUrl>#의원</styleUrl>
+      <Point>
+        <coordinates>127.034698883723,37.5154979232616,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>그래성형외과의원</name>
+      <description>[의원] 허가일: 2026-12-08 | 주소: 서울특별시 강남구 도산대로 110, 케이비엘 센터 9층 (논현동) | 전화: 02-547-1141</description>
+      <styleUrl>#의원</styleUrl>
+      <Point>
+        <coordinates>127.021019329669,37.5162788961317,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>모자연약국</name>
+      <description>[약국] 허가일: 2026-12-08 | 주소: 경기도 성남시 수정구 위례서일로 26, 창곡동 559-6번지 207호 (창곡동) | 전화: 031-759-1107</description>
+      <styleUrl>#약국</styleUrl>
+      <Point>
+        <coordinates>127.138673354172,37.4647382626549,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>자연다림노아한약국</name>
+      <description>[약국] 허가일: 2026-12-08 | 주소: 서울특별시 동대문구 고산자로 406, 화성빌딩 6층 608호 (용두동) | 전화: 02-959-1075</description>
+      <styleUrl>#약국</styleUrl>
+      <Point>
+        <coordinates>127.038579520544,37.5757971648836,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>당근약국</name>
+      <description>[약국] 허가일: 2026-12-08 | 주소: 서울특별시 중구 다산로 130, 104호 (신당동) | 전화: 070-8801-8282</description>
+      <styleUrl>#약국</styleUrl>
+      <Point>
+        <coordinates>127.011201200552,37.5553173496812,0</coordinates>
+      </Point>
+    </Placemark>
     <Placemark>
       <name>청담셀리젠의원</name>
       <description>[의원] 허가일: 2026-12-04 | 주소: 서울특별시 강남구 학동로63길 4-1, 2층~6층 (청담동) | 전화: 02-515-7785</description>
@@ -536,22 +664,6 @@ const INLINE_KML = `<?xml version="1.0" encoding="UTF-8"?>
       <styleUrl>#약국</styleUrl>
       <Point>
         <coordinates>126.965467620952,37.3608094625219,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>연세본튼튼의원</name>
-      <description>[의원] 허가일: 2026-12-02 | 주소: 경기도 파주시 금빛로 24, 우평프라자 3층 302~304호 (금촌동) | 전화: 031-941-3278</description>
-      <styleUrl>#의원</styleUrl>
-      <Point>
-        <coordinates>126.766883202156,37.7519885302207,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>메디라이프 약국</name>
-      <description>[약국] 허가일: 2026-12-02 | 주소: 경기도 안산시 단원구 달미로 64, 롯데마트 2층 일부호 (선부동) | 전화: </description>
-      <styleUrl>#약국</styleUrl>
-      <Point>
-        <coordinates>126.815497306415,37.3414187124417,0</coordinates>
       </Point>
     </Placemark>
   </Document>
