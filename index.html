@@ -338,6 +338,46 @@ const INLINE_GEOJSON = {
       "geometry": {
         "type": "Point",
         "coordinates": [
+          127.034963002746,
+          37.4851802538717
+        ]
+      },
+      "properties": {
+        "name": "재생의원",
+        "category": "의원",
+        "address": "서울특별시 강남구 남부순환로351길 4, 도곡동 STAY77 2층 (도곡동)",
+        "phone": "02-2039-8400",
+        "date": "2026-12-10",
+        "sido": "서울특별시",
+        "sigungu": "강남구",
+        "color": "#3498db"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.985696429278,
+          37.5627751081026
+        ]
+      },
+      "properties": {
+        "name": "명동3번가라인영약국",
+        "category": "약국",
+        "address": "서울특별시 중구 명동10길 35-19, 1층 (명동2가)",
+        "phone": "",
+        "date": "2026-12-10",
+        "sido": "서울특별시",
+        "sigungu": "중구",
+        "color": "#2ecc71"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           127.02010810325,
           37.5167802830689
         ]
@@ -592,53 +632,13 @@ const INLINE_GEOJSON = {
         "sigungu": "중구",
         "color": "#2ecc71"
       }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          127.045196989614,
-          37.5184583136717
-        ]
-      },
-      "properties": {
-        "name": "청담셀리젠의원",
-        "category": "의원",
-        "address": "서울특별시 강남구 학동로63길 4-1, 2층~6층 (청담동)",
-        "phone": "02-515-7785",
-        "date": "2026-12-04",
-        "sido": "서울특별시",
-        "sigungu": "강남구",
-        "color": "#3498db"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          126.970292229817,
-          37.5206277049128
-        ]
-      },
-      "properties": {
-        "name": "이촌바른약국",
-        "category": "약국",
-        "address": "서울특별시 용산구 이촌로64길 14, 112호 (이촌동)",
-        "phone": "",
-        "date": "2026-12-04",
-        "sido": "서울특별시",
-        "sigungu": "용산구",
-        "color": "#2ecc71"
-      }
     }
   ]
 };
 const INLINE_KML = `<?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>서울/경기 신규 허가 의료기관 (2026-12-11)</name>
+    <name>서울/경기 신규 허가 의료기관 (2026-12-12)</name>
     <description>의료기관 신규 허가 정보 (행정안전부 공공데이터)</description>
     <Style id="병원">
       <IconStyle>
@@ -658,6 +658,22 @@ const INLINE_KML = `<?xml version="1.0" encoding="UTF-8"?>
         <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
       </IconStyle>
     </Style>
+    <Placemark>
+      <name>재생의원</name>
+      <description>[의원] 허가일: 2026-12-10 | 주소: 서울특별시 강남구 남부순환로351길 4, 도곡동 STAY77 2층 (도곡동) | 전화: 02-2039-8400</description>
+      <styleUrl>#의원</styleUrl>
+      <Point>
+        <coordinates>127.034963002746,37.4851802538717,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>명동3번가라인영약국</name>
+      <description>[약국] 허가일: 2026-12-10 | 주소: 서울특별시 중구 명동10길 35-19, 1층 (명동2가) | 전화: </description>
+      <styleUrl>#약국</styleUrl>
+      <Point>
+        <coordinates>126.985696429278,37.5627751081026,0</coordinates>
+      </Point>
+    </Placemark>
     <Placemark>
       <name>오르네피부과의원</name>
       <description>[의원] 허가일: 2026-12-09 | 주소: 서울특별시 강남구 도산대로 107, BIO 6층 (신사동) | 전화: 02-6954-0404</description>
@@ -760,22 +776,6 @@ const INLINE_KML = `<?xml version="1.0" encoding="UTF-8"?>
       <styleUrl>#약국</styleUrl>
       <Point>
         <coordinates>127.011201200552,37.5553173496812,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>청담셀리젠의원</name>
-      <description>[의원] 허가일: 2026-12-04 | 주소: 서울특별시 강남구 학동로63길 4-1, 2층~6층 (청담동) | 전화: 02-515-7785</description>
-      <styleUrl>#의원</styleUrl>
-      <Point>
-        <coordinates>127.045196989614,37.5184583136717,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>이촌바른약국</name>
-      <description>[약국] 허가일: 2026-12-04 | 주소: 서울특별시 용산구 이촌로64길 14, 112호 (이촌동) | 전화: </description>
-      <styleUrl>#약국</styleUrl>
-      <Point>
-        <coordinates>126.970292229817,37.5206277049128,0</coordinates>
       </Point>
     </Placemark>
   </Document>
