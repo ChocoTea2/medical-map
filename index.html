@@ -338,6 +338,46 @@ const INLINE_GEOJSON = {
       "geometry": {
         "type": "Point",
         "coordinates": [
+          127.0227028482,
+          37.5048350165747
+        ]
+      },
+      "properties": {
+        "name": "금토약국",
+        "category": "약국",
+        "address": "서울특별시 서초구 사평대로55길 18, 1층 일부(101호) (반포동)",
+        "phone": "",
+        "date": "2026-12-11",
+        "sido": "서울특별시",
+        "sigungu": "서초구",
+        "color": "#2ecc71"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.055931948589,
+          37.6763908823739
+        ]
+      },
+      "properties": {
+        "name": "엘림온누리약국",
+        "category": "약국",
+        "address": "서울특별시 노원구 동일로242가길 12, 101호 (상계동)",
+        "phone": "02-3959-5345",
+        "date": "2026-12-11",
+        "sido": "서울특별시",
+        "sigungu": "노원구",
+        "color": "#2ecc71"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           127.034963002746,
           37.4851802538717
         ]
@@ -638,7 +678,7 @@ const INLINE_GEOJSON = {
 const INLINE_KML = `<?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>서울/경기 신규 허가 의료기관 (2026-12-12)</name>
+    <name>서울/경기 신규 허가 의료기관 (2026-12-13)</name>
     <description>의료기관 신규 허가 정보 (행정안전부 공공데이터)</description>
     <Style id="병원">
       <IconStyle>
@@ -658,6 +698,22 @@ const INLINE_KML = `<?xml version="1.0" encoding="UTF-8"?>
         <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
       </IconStyle>
     </Style>
+    <Placemark>
+      <name>금토약국</name>
+      <description>[약국] 허가일: 2026-12-11 | 주소: 서울특별시 서초구 사평대로55길 18, 1층 일부(101호) (반포동) | 전화: </description>
+      <styleUrl>#약국</styleUrl>
+      <Point>
+        <coordinates>127.0227028482,37.5048350165747,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>엘림온누리약국</name>
+      <description>[약국] 허가일: 2026-12-11 | 주소: 서울특별시 노원구 동일로242가길 12, 101호 (상계동) | 전화: 02-3959-5345</description>
+      <styleUrl>#약국</styleUrl>
+      <Point>
+        <coordinates>127.055931948589,37.6763908823739,0</coordinates>
+      </Point>
+    </Placemark>
     <Placemark>
       <name>재생의원</name>
       <description>[의원] 허가일: 2026-12-10 | 주소: 서울특별시 강남구 남부순환로351길 4, 도곡동 STAY77 2층 (도곡동) | 전화: 02-2039-8400</description>
