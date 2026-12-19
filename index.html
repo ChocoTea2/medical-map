@@ -338,6 +338,26 @@ const INLINE_GEOJSON = {
       "geometry": {
         "type": "Point",
         "coordinates": [
+          127.001088324244,
+          37.5043279449175
+        ]
+      },
+      "properties": {
+        "name": "늘봄약국",
+        "category": "약국",
+        "address": "서울특별시 서초구 반포대로 287, 래미안퍼스티지 중심상가 4층 413호 (반포동)",
+        "phone": "02-6397-0490",
+        "date": "2026-12-17",
+        "sido": "서울특별시",
+        "sigungu": "서초구",
+        "color": "#2ecc71"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           126.981270899372,
           37.4791241175051
         ]
@@ -612,53 +632,13 @@ const INLINE_GEOJSON = {
         "sigungu": "강남구",
         "color": "#2ecc71"
       }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          127.0227028482,
-          37.5048350165747
-        ]
-      },
-      "properties": {
-        "name": "금토약국",
-        "category": "약국",
-        "address": "서울특별시 서초구 사평대로55길 18, 1층 일부(101호) (반포동)",
-        "phone": "",
-        "date": "2026-12-11",
-        "sido": "서울특별시",
-        "sigungu": "서초구",
-        "color": "#2ecc71"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          127.055931948589,
-          37.6763908823739
-        ]
-      },
-      "properties": {
-        "name": "엘림온누리약국",
-        "category": "약국",
-        "address": "서울특별시 노원구 동일로242가길 12, 101호 (상계동)",
-        "phone": "02-3959-5345",
-        "date": "2026-12-11",
-        "sido": "서울특별시",
-        "sigungu": "노원구",
-        "color": "#2ecc71"
-      }
     }
   ]
 };
 const INLINE_KML = `<?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>서울/경기 신규 허가 의료기관 (2026-12-18)</name>
+    <name>서울/경기 신규 허가 의료기관 (2026-12-19)</name>
     <description>의료기관 신규 허가 정보 (행정안전부 공공데이터)</description>
     <Style id="병원">
       <IconStyle>
@@ -678,6 +658,14 @@ const INLINE_KML = `<?xml version="1.0" encoding="UTF-8"?>
         <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
       </IconStyle>
     </Style>
+    <Placemark>
+      <name>늘봄약국</name>
+      <description>[약국] 허가일: 2026-12-17 | 주소: 서울특별시 서초구 반포대로 287, 래미안퍼스티지 중심상가 4층 413호 (반포동) | 전화: 02-6397-0490</description>
+      <styleUrl>#약국</styleUrl>
+      <Point>
+        <coordinates>127.001088324244,37.5043279449175,0</coordinates>
+      </Point>
+    </Placemark>
     <Placemark>
       <name>에이치에스(HS)편한숨내과의원</name>
       <description>[의원] 허가일: 2026-12-16 | 주소: 서울특별시 동작구 동작대로 29, B1,4,10~12층 (사당동) | 전화: 02-511-7893</description>
@@ -788,22 +776,6 @@ const INLINE_KML = `<?xml version="1.0" encoding="UTF-8"?>
       <styleUrl>#약국</styleUrl>
       <Point>
         <coordinates>127.037754521265,37.4984360958268,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>금토약국</name>
-      <description>[약국] 허가일: 2026-12-11 | 주소: 서울특별시 서초구 사평대로55길 18, 1층 일부(101호) (반포동) | 전화: </description>
-      <styleUrl>#약국</styleUrl>
-      <Point>
-        <coordinates>127.0227028482,37.5048350165747,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>엘림온누리약국</name>
-      <description>[약국] 허가일: 2026-12-11 | 주소: 서울특별시 노원구 동일로242가길 12, 101호 (상계동) | 전화: 02-3959-5345</description>
-      <styleUrl>#약국</styleUrl>
-      <Point>
-        <coordinates>127.055931948589,37.6763908823739,0</coordinates>
       </Point>
     </Placemark>
   </Document>
