@@ -338,6 +338,46 @@ const INLINE_GEOJSON = {
       "geometry": {
         "type": "Point",
         "coordinates": [
+          127.028830264591,
+          37.4993816940953
+        ]
+      },
+      "properties": {
+        "name": "보름의원",
+        "category": "의원",
+        "address": "서울특별시 강남구 강남대로94길 18, 15층 (역삼동)",
+        "phone": "02-6951-1522",
+        "date": "2026-12-22",
+        "sido": "서울특별시",
+        "sigungu": "강남구",
+        "color": "#3498db"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.048042600838,
+          37.5052676598812
+        ]
+      },
+      "properties": {
+        "name": "하이맵의원",
+        "category": "의원",
+        "address": "서울특별시 강남구 선릉로93길 5, 광희타워 3층 (역삼동)",
+        "phone": "02-6232-7582",
+        "date": "2026-12-22",
+        "sido": "서울특별시",
+        "sigungu": "강남구",
+        "color": "#3498db"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           127.017856030002,
           37.5739006593057
         ]
@@ -351,6 +391,26 @@ const INLINE_GEOJSON = {
         "sido": "서울특별시",
         "sigungu": "종로구",
         "color": "#3498db"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.104140595235,
+          37.1720680647347
+        ]
+      },
+      "properties": {
+        "name": "동탄메가꼬모약국",
+        "category": "약국",
+        "address": "경기도 화성시 동탄구 동탄대로 181, B동 B2층 CB201-2호 (송동, 동탄린스트라우스더레이크)",
+        "phone": "",
+        "date": "2026-12-21",
+        "sido": "경기도",
+        "sigungu": "화성시",
+        "color": "#2ecc71"
       }
     },
     {
@@ -538,6 +598,26 @@ const INLINE_GEOJSON = {
       "geometry": {
         "type": "Point",
         "coordinates": [
+          126.768327279353,
+          37.7524504195767
+        ]
+      },
+      "properties": {
+        "name": "신코끼리약국",
+        "category": "약국",
+        "address": "경기도 파주시 새꽃로 27, 금촌크리닉센터 1층 105,106호 (금촌동)",
+        "phone": "",
+        "date": "2026-12-18",
+        "sido": "경기도",
+        "sigungu": "파주시",
+        "color": "#2ecc71"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           126.950431044036,
           37.3913516568261
         ]
@@ -672,73 +752,13 @@ const INLINE_GEOJSON = {
         "sigungu": "서초구",
         "color": "#2ecc71"
       }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          126.981270899372,
-          37.4791241175051
-        ]
-      },
-      "properties": {
-        "name": "에이치에스(HS)편한숨내과의원",
-        "category": "의원",
-        "address": "서울특별시 동작구 동작대로 29, B1,4,10~12층 (사당동)",
-        "phone": "02-511-7893",
-        "date": "2026-12-16",
-        "sido": "서울특별시",
-        "sigungu": "동작구",
-        "color": "#3498db"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          126.836144009795,
-          37.625187428621
-        ]
-      },
-      "properties": {
-        "name": "자인트약국",
-        "category": "약국",
-        "address": "경기도 고양시 덕양구 충장로 150, 롯데마트 고양점 1층 일부호 (행신동)",
-        "phone": "031-979-8900",
-        "date": "2026-12-16",
-        "sido": "경기도",
-        "sigungu": "고양시",
-        "color": "#2ecc71"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          126.855865482165,
-          37.521247537677
-        ]
-      },
-      "properties": {
-        "name": "태평양온누리약국",
-        "category": "약국",
-        "address": "서울특별시 양천구 신월로 314, 1층 (신정동)",
-        "phone": "02-2652-9007",
-        "date": "2026-12-16",
-        "sido": "서울특별시",
-        "sigungu": "양천구",
-        "color": "#2ecc71"
-      }
     }
   ]
 };
 const INLINE_KML = `<?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>서울/경기 신규 허가 의료기관 (2026-12-23)</name>
+    <name>서울/경기 신규 허가 의료기관 (2026-12-24)</name>
     <description>의료기관 신규 허가 정보 (행정안전부 공공데이터)</description>
     <Style id="병원">
       <IconStyle>
@@ -759,11 +779,35 @@ const INLINE_KML = `<?xml version="1.0" encoding="UTF-8"?>
       </IconStyle>
     </Style>
     <Placemark>
+      <name>보름의원</name>
+      <description>[의원] 허가일: 2026-12-22 | 주소: 서울특별시 강남구 강남대로94길 18, 15층 (역삼동) | 전화: 02-6951-1522</description>
+      <styleUrl>#의원</styleUrl>
+      <Point>
+        <coordinates>127.028830264591,37.4993816940953,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>하이맵의원</name>
+      <description>[의원] 허가일: 2026-12-22 | 주소: 서울특별시 강남구 선릉로93길 5, 광희타워 3층 (역삼동) | 전화: 02-6232-7582</description>
+      <styleUrl>#의원</styleUrl>
+      <Point>
+        <coordinates>127.048042600838,37.5052676598812,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>동묘제일신경외과의원</name>
       <description>[의원] 허가일: 2026-12-21 | 주소: 서울특별시 종로구 종로 365, 3층 301호 (숭인동) | 전화: 02-6365-8275</description>
       <styleUrl>#의원</styleUrl>
       <Point>
         <coordinates>127.017856030002,37.5739006593057,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>동탄메가꼬모약국</name>
+      <description>[약국] 허가일: 2026-12-21 | 주소: 경기도 화성시 동탄구 동탄대로 181, B동 B2층 CB201-2호 (송동, 동탄린스트라우스더레이크) | 전화: </description>
+      <styleUrl>#약국</styleUrl>
+      <Point>
+        <coordinates>127.104140595235,37.1720680647347,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -839,6 +883,14 @@ const INLINE_KML = `<?xml version="1.0" encoding="UTF-8"?>
       </Point>
     </Placemark>
     <Placemark>
+      <name>신코끼리약국</name>
+      <description>[약국] 허가일: 2026-12-18 | 주소: 경기도 파주시 새꽃로 27, 금촌크리닉센터 1층 105,106호 (금촌동) | 전화: </description>
+      <styleUrl>#약국</styleUrl>
+      <Point>
+        <coordinates>126.768327279353,37.7524504195767,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>미즈봄약국</name>
       <description>[약국] 허가일: 2026-12-18 | 주소: 경기도 안양시 동안구 시민대로 175, 동안프라자빌딩 508호 (비산동) | 전화: </description>
       <styleUrl>#약국</styleUrl>
@@ -892,30 +944,6 @@ const INLINE_KML = `<?xml version="1.0" encoding="UTF-8"?>
       <styleUrl>#약국</styleUrl>
       <Point>
         <coordinates>127.001088324244,37.5043279449175,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>에이치에스(HS)편한숨내과의원</name>
-      <description>[의원] 허가일: 2026-12-16 | 주소: 서울특별시 동작구 동작대로 29, B1,4,10~12층 (사당동) | 전화: 02-511-7893</description>
-      <styleUrl>#의원</styleUrl>
-      <Point>
-        <coordinates>126.981270899372,37.4791241175051,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>자인트약국</name>
-      <description>[약국] 허가일: 2026-12-16 | 주소: 경기도 고양시 덕양구 충장로 150, 롯데마트 고양점 1층 일부호 (행신동) | 전화: 031-979-8900</description>
-      <styleUrl>#약국</styleUrl>
-      <Point>
-        <coordinates>126.836144009795,37.625187428621,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>태평양온누리약국</name>
-      <description>[약국] 허가일: 2026-12-16 | 주소: 서울특별시 양천구 신월로 314, 1층 (신정동) | 전화: 02-2652-9007</description>
-      <styleUrl>#약국</styleUrl>
-      <Point>
-        <coordinates>126.855865482165,37.521247537677,0</coordinates>
       </Point>
     </Placemark>
   </Document>
