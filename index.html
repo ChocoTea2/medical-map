@@ -338,6 +338,66 @@ const INLINE_GEOJSON = {
       "geometry": {
         "type": "Point",
         "coordinates": [
+          127.106846702056,
+          37.5045912862017
+        ]
+      },
+      "properties": {
+        "name": "골든타임성형외과의원",
+        "category": "의원",
+        "address": "서울특별시 송파구 백제고분로 364, 대신빌딩 6층 (석촌동)",
+        "phone": "02-412-1119",
+        "date": "2026-12-30",
+        "sido": "서울특별시",
+        "sigungu": "송파구",
+        "color": "#3498db"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.957932221566,
+          37.4053969847832
+        ]
+      },
+      "properties": {
+        "name": "안양누리약국",
+        "category": "약국",
+        "address": "경기도 안양시 동안구 관평로 328, 1층 7호 (관양동)",
+        "phone": "",
+        "date": "2026-12-30",
+        "sido": "경기도",
+        "sigungu": "안양시",
+        "color": "#2ecc71"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.09581678828,
+          37.7445862233499
+        ]
+      },
+      "properties": {
+        "name": "연세으뜸유외과의원",
+        "category": "의원",
+        "address": "경기도 의정부시 오목로225번길 162, 506호 (민락동)",
+        "phone": "031-852-6875",
+        "date": "2026-12-29",
+        "sido": "경기도",
+        "sigungu": "의정부시",
+        "color": "#3498db"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           127.041253184836,
           37.5253031429158
         ]
@@ -532,93 +592,13 @@ const INLINE_GEOJSON = {
         "sigungu": "성북구",
         "color": "#3498db"
       }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          126.721919076307,
-          37.7096507518268
-        ]
-      },
-      "properties": {
-        "name": "햇살가득약국",
-        "category": "약국",
-        "address": "경기도 파주시 양지로 117, 예스프라자운정 102호 (동패동)",
-        "phone": "",
-        "date": "2026-12-24",
-        "sido": "경기도",
-        "sigungu": "파주시",
-        "color": "#2ecc71"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          126.727496126419,
-          37.3773424502175
-        ]
-      },
-      "properties": {
-        "name": "메디온약국",
-        "category": "약국",
-        "address": "경기도 시흥시 배곧4로 30, 배곧타운I 307호 (배곧동)",
-        "phone": "031-434-0430",
-        "date": "2026-12-24",
-        "sido": "경기도",
-        "sigungu": "시흥시",
-        "color": "#2ecc71"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          126.879765996199,
-          37.4363863690264
-        ]
-      },
-      "properties": {
-        "name": "호재약국",
-        "category": "약국",
-        "address": "경기도 광명시 오리로 380, 1층 (소하동)",
-        "phone": "",
-        "date": "2026-12-24",
-        "sido": "경기도",
-        "sigungu": "광명시",
-        "color": "#2ecc71"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          126.843404613067,
-          37.492424136688
-        ]
-      },
-      "properties": {
-        "name": "이약국",
-        "category": "약국",
-        "address": "서울특별시 구로구 오류로8길 57, 대성빌딩 1층 101호 (오류동)",
-        "phone": "02-2685-1077",
-        "date": "2026-12-24",
-        "sido": "서울특별시",
-        "sigungu": "구로구",
-        "color": "#2ecc71"
-      }
     }
   ]
 };
 const INLINE_KML = `<?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>서울/경기 신규 허가 의료기관 (2026-12-31)</name>
+    <name>서울/경기 신규 허가 의료기관 (2027-01-01)</name>
     <description>의료기관 신규 허가 정보 (행정안전부 공공데이터)</description>
     <Style id="병원">
       <IconStyle>
@@ -638,6 +618,30 @@ const INLINE_KML = `<?xml version="1.0" encoding="UTF-8"?>
         <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
       </IconStyle>
     </Style>
+    <Placemark>
+      <name>골든타임성형외과의원</name>
+      <description>[의원] 허가일: 2026-12-30 | 주소: 서울특별시 송파구 백제고분로 364, 대신빌딩 6층 (석촌동) | 전화: 02-412-1119</description>
+      <styleUrl>#의원</styleUrl>
+      <Point>
+        <coordinates>127.106846702056,37.5045912862017,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>안양누리약국</name>
+      <description>[약국] 허가일: 2026-12-30 | 주소: 경기도 안양시 동안구 관평로 328, 1층 7호 (관양동) | 전화: </description>
+      <styleUrl>#약국</styleUrl>
+      <Point>
+        <coordinates>126.957932221566,37.4053969847832,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>연세으뜸유외과의원</name>
+      <description>[의원] 허가일: 2026-12-29 | 주소: 경기도 의정부시 오목로225번길 162, 506호 (민락동) | 전화: 031-852-6875</description>
+      <styleUrl>#의원</styleUrl>
+      <Point>
+        <coordinates>127.09581678828,37.7445862233499,0</coordinates>
+      </Point>
+    </Placemark>
     <Placemark>
       <name>바미크성형외과의원</name>
       <description>[의원] 허가일: 2026-12-29 | 주소: 서울특별시 강남구 선릉로158길 16, 3층 (청담동) | 전화: 02546146</description>
@@ -716,38 +720,6 @@ const INLINE_KML = `<?xml version="1.0" encoding="UTF-8"?>
       <styleUrl>#의원</styleUrl>
       <Point>
         <coordinates>127.020145595908,37.5846652768171,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>햇살가득약국</name>
-      <description>[약국] 허가일: 2026-12-24 | 주소: 경기도 파주시 양지로 117, 예스프라자운정 102호 (동패동) | 전화: </description>
-      <styleUrl>#약국</styleUrl>
-      <Point>
-        <coordinates>126.721919076307,37.7096507518268,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>메디온약국</name>
-      <description>[약국] 허가일: 2026-12-24 | 주소: 경기도 시흥시 배곧4로 30, 배곧타운I 307호 (배곧동) | 전화: 031-434-0430</description>
-      <styleUrl>#약국</styleUrl>
-      <Point>
-        <coordinates>126.727496126419,37.3773424502175,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>호재약국</name>
-      <description>[약국] 허가일: 2026-12-24 | 주소: 경기도 광명시 오리로 380, 1층 (소하동) | 전화: </description>
-      <styleUrl>#약국</styleUrl>
-      <Point>
-        <coordinates>126.879765996199,37.4363863690264,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>이약국</name>
-      <description>[약국] 허가일: 2026-12-24 | 주소: 서울특별시 구로구 오류로8길 57, 대성빌딩 1층 101호 (오류동) | 전화: 02-2685-1077</description>
-      <styleUrl>#약국</styleUrl>
-      <Point>
-        <coordinates>126.843404613067,37.492424136688,0</coordinates>
       </Point>
     </Placemark>
   </Document>
