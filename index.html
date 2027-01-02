@@ -338,6 +338,86 @@ const INLINE_GEOJSON = {
       "geometry": {
         "type": "Point",
         "coordinates": [
+          126.910430101525,
+          37.1153262459821
+        ]
+      },
+      "properties": {
+        "name": "더튼튼약국",
+        "category": "약국",
+        "address": "경기도 화성시 만세구 향남읍 상신하길로298번길 7-5, 1층 101-103호",
+        "phone": "031-8043-5858",
+        "date": "2026-12-31",
+        "sido": "경기도",
+        "sigungu": "화성시",
+        "color": "#2ecc71"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.020611936716,
+          37.5139723982051
+        ]
+      },
+      "properties": {
+        "name": "신사엔약국",
+        "category": "약국",
+        "address": "서울특별시 강남구 강남대로 584, 성일빌딩 1층 (논현동)",
+        "phone": "070-4203-8411",
+        "date": "2026-12-31",
+        "sido": "서울특별시",
+        "sigungu": "강남구",
+        "color": "#2ecc71"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.001207239452,
+          37.5706678817379
+        ]
+      },
+      "properties": {
+        "name": "8번출구약국",
+        "category": "약국",
+        "address": "서울특별시 종로구 종로 210, 1층 108호 109호 110호 (종로5가)",
+        "phone": "",
+        "date": "2026-12-31",
+        "sido": "서울특별시",
+        "sigungu": "종로구",
+        "color": "#2ecc71"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.98559247667,
+          37.5771346198438
+        ]
+      },
+      "properties": {
+        "name": "안국도레미약국",
+        "category": "약국",
+        "address": "서울특별시 종로구 북촌로 3, 1층 (재동)",
+        "phone": "",
+        "date": "2026-12-31",
+        "sido": "서울특별시",
+        "sigungu": "종로구",
+        "color": "#2ecc71"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           127.106846702056,
           37.5045912862017
         ]
@@ -350,6 +430,26 @@ const INLINE_GEOJSON = {
         "date": "2026-12-30",
         "sido": "서울특별시",
         "sigungu": "송파구",
+        "color": "#3498db"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.981025044659,
+          37.5664884462972
+        ]
+      },
+      "properties": {
+        "name": "루센트의원",
+        "category": "의원",
+        "address": "서울특별시 중구 을지로 29, 더존을지타워 지하 1층 (을지로1가)",
+        "phone": "02-3789-5526",
+        "date": "2026-12-30",
+        "sido": "서울특별시",
+        "sigungu": "중구",
         "color": "#3498db"
       }
     },
@@ -572,33 +672,13 @@ const INLINE_GEOJSON = {
         "sigungu": "강남구",
         "color": "#3498db"
       }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          127.020145595908,
-          37.5846652768171
-        ]
-      },
-      "properties": {
-        "name": "보문센트럴이비인후과의원",
-        "category": "의원",
-        "address": "서울특별시 성북구 고려대로6길 8, 아이파크상가동 205호 (보문동1가)",
-        "phone": "02-953-7577",
-        "date": "2026-12-25",
-        "sido": "서울특별시",
-        "sigungu": "성북구",
-        "color": "#3498db"
-      }
     }
   ]
 };
 const INLINE_KML = `<?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>서울/경기 신규 허가 의료기관 (2027-01-01)</name>
+    <name>서울/경기 신규 허가 의료기관 (2027-01-02)</name>
     <description>의료기관 신규 허가 정보 (행정안전부 공공데이터)</description>
     <Style id="병원">
       <IconStyle>
@@ -619,11 +699,51 @@ const INLINE_KML = `<?xml version="1.0" encoding="UTF-8"?>
       </IconStyle>
     </Style>
     <Placemark>
+      <name>더튼튼약국</name>
+      <description>[약국] 허가일: 2026-12-31 | 주소: 경기도 화성시 만세구 향남읍 상신하길로298번길 7-5, 1층 101-103호 | 전화: 031-8043-5858</description>
+      <styleUrl>#약국</styleUrl>
+      <Point>
+        <coordinates>126.910430101525,37.1153262459821,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>신사엔약국</name>
+      <description>[약국] 허가일: 2026-12-31 | 주소: 서울특별시 강남구 강남대로 584, 성일빌딩 1층 (논현동) | 전화: 070-4203-8411</description>
+      <styleUrl>#약국</styleUrl>
+      <Point>
+        <coordinates>127.020611936716,37.5139723982051,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>8번출구약국</name>
+      <description>[약국] 허가일: 2026-12-31 | 주소: 서울특별시 종로구 종로 210, 1층 108호 109호 110호 (종로5가) | 전화: </description>
+      <styleUrl>#약국</styleUrl>
+      <Point>
+        <coordinates>127.001207239452,37.5706678817379,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>안국도레미약국</name>
+      <description>[약국] 허가일: 2026-12-31 | 주소: 서울특별시 종로구 북촌로 3, 1층 (재동) | 전화: </description>
+      <styleUrl>#약국</styleUrl>
+      <Point>
+        <coordinates>126.98559247667,37.5771346198438,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>골든타임성형외과의원</name>
       <description>[의원] 허가일: 2026-12-30 | 주소: 서울특별시 송파구 백제고분로 364, 대신빌딩 6층 (석촌동) | 전화: 02-412-1119</description>
       <styleUrl>#의원</styleUrl>
       <Point>
         <coordinates>127.106846702056,37.5045912862017,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>루센트의원</name>
+      <description>[의원] 허가일: 2026-12-30 | 주소: 서울특별시 중구 을지로 29, 더존을지타워 지하 1층 (을지로1가) | 전화: 02-3789-5526</description>
+      <styleUrl>#의원</styleUrl>
+      <Point>
+        <coordinates>126.981025044659,37.5664884462972,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -712,14 +832,6 @@ const INLINE_KML = `<?xml version="1.0" encoding="UTF-8"?>
       <styleUrl>#의원</styleUrl>
       <Point>
         <coordinates>127.048534028271,37.5196197341193,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>보문센트럴이비인후과의원</name>
-      <description>[의원] 허가일: 2026-12-25 | 주소: 서울특별시 성북구 고려대로6길 8, 아이파크상가동 205호 (보문동1가) | 전화: 02-953-7577</description>
-      <styleUrl>#의원</styleUrl>
-      <Point>
-        <coordinates>127.020145595908,37.5846652768171,0</coordinates>
       </Point>
     </Placemark>
   </Document>
